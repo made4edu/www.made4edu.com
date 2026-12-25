@@ -1,0 +1,14 @@
+# This robots.txt file controls crawling of URLs under www.made4edu.com.
+
+# Block the Internet Archive / Wayback Machine crawlers
+User-agent: ia_archiver
+Disallow: /
+
+User-agent: archive.org_bot
+Disallow: /
+
+# Allow all other crawlers to access the homepage only
+User-agent: *
+Allow: /$
+Allow: /index.html$
+Disallow: /
